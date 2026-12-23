@@ -1,0 +1,20 @@
+{
+  "name": "aegon",
+  "package": "aegon",
+  "version": "1.0.0",
+  "title": "مكتبة aegon للغة APL",
+  "description": "مكتبة aegon للغة APL. كلمات عربية للغة APL تلف حزمة aegon.",
+  "entry": "aegon_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aegon"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aegon"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aegon"
+}
